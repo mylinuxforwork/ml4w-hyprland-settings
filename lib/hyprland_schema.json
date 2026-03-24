@@ -1,0 +1,826 @@
+{
+    "general": {
+        "border_size": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "gaps_in": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "gaps_out": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "float_gaps": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "gaps_workspaces": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "col.inactive_border": {
+            "type": "str",
+            "raw_type": "gradient"
+        },
+        "col.active_border": {
+            "type": "str",
+            "raw_type": "gradient"
+        },
+        "col.nogroup_border": {
+            "type": "str",
+            "raw_type": "gradient"
+        },
+        "col.nogroup_border_active": {
+            "type": "str",
+            "raw_type": "gradient"
+        },
+        "layout": {
+            "type": "str",
+            "raw_type": "str"
+        },
+        "no_focus_fallback": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "resize_on_border": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "extend_border_grab_area": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "hover_icon_on_border": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "allow_tearing": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "resize_corner": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "modal_parent_blocking": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "locale": {
+            "type": "str",
+            "raw_type": "str"
+        }
+    },
+    "decoration": {
+        "rounding": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "rounding_power": {
+            "type": "float",
+            "raw_type": "float"
+        },
+        "active_opacity": {
+            "type": "float",
+            "raw_type": "float"
+        },
+        "inactive_opacity": {
+            "type": "float",
+            "raw_type": "float"
+        },
+        "fullscreen_opacity": {
+            "type": "float",
+            "raw_type": "float"
+        },
+        "dim_modal": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "dim_inactive": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "dim_strength": {
+            "type": "float",
+            "raw_type": "float"
+        },
+        "dim_special": {
+            "type": "float",
+            "raw_type": "float"
+        },
+        "dim_around": {
+            "type": "float",
+            "raw_type": "float"
+        },
+        "screen_shader": {
+            "type": "str",
+            "raw_type": "str"
+        },
+        "border_part_of_window": {
+            "type": "bool",
+            "raw_type": "bool"
+        }
+    },
+    "animations": {
+        "enabled": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "workspace_wraparound": {
+            "type": "bool",
+            "raw_type": "bool"
+        }
+    },
+    "input": {
+        "kb_model": {
+            "type": "str",
+            "raw_type": "str"
+        },
+        "kb_layout": {
+            "type": "str",
+            "raw_type": "str"
+        },
+        "kb_variant": {
+            "type": "str",
+            "raw_type": "str"
+        },
+        "kb_options": {
+            "type": "str",
+            "raw_type": "str"
+        },
+        "kb_rules": {
+            "type": "str",
+            "raw_type": "str"
+        },
+        "kb_file": {
+            "type": "str",
+            "raw_type": "str"
+        },
+        "numlock_by_default": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "resolve_binds_by_sym": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "repeat_rate": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "repeat_delay": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "sensitivity": {
+            "type": "float",
+            "raw_type": "float"
+        },
+        "accel_profile": {
+            "type": "str",
+            "raw_type": "str"
+        },
+        "force_no_accel": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "rotation": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "left_handed": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "scroll_points": {
+            "type": "str",
+            "raw_type": "str"
+        },
+        "scroll_method": {
+            "type": "str",
+            "raw_type": "str"
+        },
+        "scroll_button": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "scroll_button_lock": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "scroll_factor": {
+            "type": "float",
+            "raw_type": "float"
+        },
+        "natural_scroll": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "follow_mouse": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "follow_mouse_threshold": {
+            "type": "float",
+            "raw_type": "float"
+        },
+        "focus_on_close": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "mouse_refocus": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "float_switch_override_focus": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "special_fallthrough": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "off_window_axis_events": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "emulate_discrete_scroll": {
+            "type": "int",
+            "raw_type": "int"
+        }
+    },
+    "gestures": {
+        "workspace_swipe_distance": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "workspace_swipe_touch": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "workspace_swipe_invert": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "workspace_swipe_touch_invert": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "workspace_swipe_min_speed_to_force": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "workspace_swipe_cancel_ratio": {
+            "type": "float",
+            "raw_type": "float"
+        },
+        "workspace_swipe_create_new": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "workspace_swipe_direction_lock": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "workspace_swipe_direction_lock_threshold": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "workspace_swipe_forever": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "workspace_swipe_use_r": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "close_max_timeout": {
+            "type": "int",
+            "raw_type": "int"
+        }
+    },
+    "group": {
+        "auto_group": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "insert_after_current": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "focus_removed_window": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "drag_into_group": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "merge_groups_on_drag": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "merge_groups_on_groupbar": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "merge_floated_into_tiled_on_groupbar": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "group_on_movetoworkspace": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "col.border_active": {
+            "type": "str",
+            "raw_type": "gradient"
+        },
+        "col.border_inactive": {
+            "type": "str",
+            "raw_type": "gradient"
+        },
+        "col.border_locked_active": {
+            "type": "str",
+            "raw_type": "gradient"
+        },
+        "col.border_locked_inactive": {
+            "type": "str",
+            "raw_type": "gradient"
+        }
+    },
+    "misc": {
+        "disable_hyprland_logo": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "disable_splash_rendering": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "disable_scale_notification": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "col.splash": {
+            "type": "str",
+            "raw_type": "color"
+        },
+        "font_family": {
+            "type": "str",
+            "raw_type": "string"
+        },
+        "splash_font_family": {
+            "type": "str",
+            "raw_type": "string"
+        },
+        "force_default_wallpaper": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "vfr": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "vrr": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "mouse_move_enables_dpms": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "key_press_enables_dpms": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "name_vk_after_proc": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "always_follow_on_dnd": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "layers_hog_keyboard_focus": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "animate_manual_resizes": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "animate_mouse_windowdragging": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "disable_autoreload": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "enable_swallow": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "swallow_regex": {
+            "type": "str",
+            "raw_type": "str"
+        },
+        "swallow_exception_regex": {
+            "type": "str",
+            "raw_type": "str"
+        },
+        "focus_on_activate": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "mouse_move_focuses_monitor": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "allow_session_lock_restore": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "session_lock_xray": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "background_color": {
+            "type": "str",
+            "raw_type": "color"
+        },
+        "close_special_on_empty": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "on_focus_under_fullscreen": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "exit_window_retains_fullscreen": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "initial_workspace_tracking": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "middle_click_paste": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "render_unfocused_fps": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "disable_xdg_env_checks": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "disable_hyprland_qtutils_check": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "lockdead_screen_delay": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "enable_anr_dialog": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "anr_missed_pings": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "size_limits_tiled": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "disable_watchdog_warning": {
+            "type": "bool",
+            "raw_type": "bool"
+        }
+    },
+    "layout": {
+        "single_window_aspect_ratio": {
+            "type": "str",
+            "raw_type": "vec2d"
+        },
+        "single_window_aspect_ratio_tolerance": {
+            "type": "int",
+            "raw_type": "int"
+        }
+    },
+    "binds": {
+        "pass_mouse_when_bound": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "scroll_event_delay": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "workspace_back_and_forth": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "hide_special_on_workspace_change": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "allow_workspace_cycles": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "workspace_center_on": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "focus_preferred_method": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "ignore_group_lock": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "movefocus_cycles_fullscreen": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "movefocus_cycles_groupfirst": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "window_direction_monitor_fallback": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "disable_keybind_grabbing": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "allow_pin_fullscreen": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "drag_threshold": {
+            "type": "int",
+            "raw_type": "int"
+        }
+    },
+    "xwayland": {
+        "enabled": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "use_nearest_neighbor": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "force_zero_scaling": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "create_abstract_socket": {
+            "type": "bool",
+            "raw_type": "bool"
+        }
+    },
+    "opengl": {
+        "nvidia_anti_flicker": {
+            "type": "bool",
+            "raw_type": "bool"
+        }
+    },
+    "render": {
+        "direct_scanout": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "expand_undersized_textures": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "xp_mode": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "ctm_animation": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "cm_fs_passthrough": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "cm_enabled": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "send_content_type": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "cm_auto_hdr": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "new_render_scheduling": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "non_shader_cm": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "cm_sdr_eotf": {
+            "type": "str",
+            "raw_type": "str"
+        },
+        "commit_timing_enabled": {
+            "type": "bool",
+            "raw_type": "bool"
+        }
+    },
+    "cursor": {
+        "invisible": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "sync_gsettings_theme": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "no_hardware_cursors": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "no_break_fs_vrr": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "min_refresh_rate": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "hotspot_padding": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "inactive_timeout": {
+            "type": "float",
+            "raw_type": "float"
+        },
+        "no_warps": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "persistent_warps": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "warp_on_change_workspace": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "warp_on_toggle_special": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "default_monitor": {
+            "type": "str",
+            "raw_type": "str"
+        },
+        "zoom_factor": {
+            "type": "float",
+            "raw_type": "float"
+        },
+        "zoom_rigid": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "zoom_detached_camera": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "enable_hyprcursor": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "hide_on_key_press": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "hide_on_touch": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "hide_on_tablet": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "use_cpu_buffer": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "warp_back_after_non_mouse_input": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "zoom_disable_aa": {
+            "type": "bool",
+            "raw_type": "bool"
+        }
+    },
+    "ecosystem": {
+        "no_update_news": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "no_donation_nag": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "enforce_permissions": {
+            "type": "bool",
+            "raw_type": "bool"
+        }
+    },
+    "quirks": {
+        "prefer_hdr": {
+            "type": "int",
+            "raw_type": "int"
+        }
+    },
+    "debug": {
+        "overlay": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "damage_blink": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "gl_debugging": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "disable_logs": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "disable_time": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "damage_tracking": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "enable_stdout_logs": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "manual_crash": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "suppress_errors": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "watchdog_timeout": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "disable_scale_checks": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "error_limit": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "error_position": {
+            "type": "int",
+            "raw_type": "int"
+        },
+        "colored_stdout_logs": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "pass": {
+            "type": "bool",
+            "raw_type": "bool"
+        },
+        "full_cm_proto": {
+            "type": "bool",
+            "raw_type": "bool"
+        }
+    }
+}
