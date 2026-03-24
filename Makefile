@@ -1,26 +1,20 @@
-PREFIX ?= $(HOME)/.local
-BINDIR ?= $(PREFIX)/bin
-SHAREDIR ?= $(PREFIX)/share/ml4w-hyprland-settings
+# Variables
+BIN_DIR = $(HOME)/.local/bin
+LIB_DIR = $(HOME)/.local/share/ml4w-hyprland-settings
 
 install:
-	@echo "Installing ml4w-hyprland-settings to $(PREFIX)..."
+	@echo "Installing ml4w-hyprland-settings..."
+	mkdir -p $(BIN_DIR)
+	mkdir -p $(LIB_DIR)
 	
-	# Install main executable
-	install -d $(BINDIR)
-	install -m 755 bin/ml4w-hyprland-settings $(BINDIR)/
+	@echo "Installing binary..."
+	install -m 755 bin/ml4w-hyprland-settings $(BIN_DIR)/
 	
-	# Install library files and schema
-	install -d $(SHAREDIR)
-	install -m 644 lib/hyprland_schema.json $(SHAREDIR)/
-	install -m 755 lib/hydrate.sh $(SHAREDIR)/
-	install -m 755 lib/generate_schema.py $(SHAREDIR)/
-	
-	@echo "Installation complete!"
-	@echo "Make sure $(BINDIR) is in your PATH."
-	@echo "Run 'ml4w-hyprland-settings' to start the application."
+	@echo "Installing libraries..."
+	cp -r lib/* $(LIB_DIR)/
+	@echo "Done! Make sure $(BIN_DIR) is in your PATH."
 
 uninstall:
-	@echo "Uninstalling ml4w-hyprland-settings..."
-	rm -f $(BINDIR)/ml4w-hyprland-settings
-	rm -rf $(SHAREDIR)
-	@echo "Uninstallation complete!"
+	rm -f $(BIN_DIR)/ml4w-hyprland-settings
+	rm -rf $(LIB_DIR)
+	@echo "Removed ml4w-hyprland-settings."
